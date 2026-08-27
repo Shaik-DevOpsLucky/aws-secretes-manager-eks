@@ -1,0 +1,1 @@
+# aws-secretes-manager-eks
